@@ -1,0 +1,6 @@
+{
+  "name": "Cake Shop WhatsApp Assistant",
+  "description": "AI-powered WhatsApp reply generator for cake shops, providing automated, warm, and professional customer responses with multi-lingual support, luxury tone, and upselling suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
